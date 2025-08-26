@@ -1,0 +1,196 @@
+{
+  "main": {
+    "id": "4453f5f7d6351b1e",
+    "type": "split",
+    "children": [
+      {
+        "id": "6a44c2af1cc708ea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d535e867b9a67a74",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6533c16c634c323a",
+    "type": "split",
+    "children": [
+      {
+        "id": "6202343d5b013f68",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c088725ade557ae",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b89b50c3a6fe699e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7a8fae0216c09b9a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 247.5
+  },
+  "right": {
+    "id": "7b936e6638f28c03",
+    "type": "split",
+    "children": [
+      {
+        "id": "f29904178f04925d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c4967f5d2b1166f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b2d0ff97ab53fb41",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "bc44aa826b1464f3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3c125054f5c97c83",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "d535e867b9a67a74",
+  "lastOpenFiles": [
+    "Agent.md",
+    "DSP.md",
+    "Python Libraries for LLMs.md",
+    "Untitled.canvas",
+    "2025-08-26.md",
+    "LLM Backends.md",
+    "LoRA.md",
+    "MCP.md",
+    "Memory.md",
+    "Prompt Engineering.md",
+    "RAG.md",
+    "Vector Databases.md",
+    "Tools & APIs.md",
+    "vLLM.md",
+    "Agents.md",
+    "LangChain.md",
+    "Fine-Tuning.md",
+    "Embeddings.md",
+    "Untitled",
+    "Large Language Models.md",
+    "Building Agents in Python.md",
+    "AI Concepts.md",
+    "AI Learnings/00_Index.md",
+    "AI Learnings.md",
+    "00_Index.md.md",
+    "AI Learnings",
+    "Welcome.md"
+  ]
+}
