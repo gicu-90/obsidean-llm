@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "6a44c2af1cc708ea",
+        "id": "de58b8f26b3a93fb",
         "type": "tabs",
         "children": [
           {
-            "id": "d535e867b9a67a74",
+            "id": "a9f27153f36bc896",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "AI Learnings/Agents.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Agents"
             }
           }
         ]
@@ -155,6 +159,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -163,34 +168,42 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d535e867b9a67a74",
+  "active": "a9f27153f36bc896",
   "lastOpenFiles": [
-    "Agent.md",
-    "DSP.md",
-    "Python Libraries for LLMs.md",
-    "Untitled.canvas",
-    "2025-08-26.md",
-    "LLM Backends.md",
-    "LoRA.md",
-    "MCP.md",
-    "Memory.md",
-    "Prompt Engineering.md",
-    "RAG.md",
-    "Vector Databases.md",
-    "Tools & APIs.md",
-    "vLLM.md",
-    "Agents.md",
-    "LangChain.md",
-    "Fine-Tuning.md",
-    "Embeddings.md",
-    "Untitled",
-    "Large Language Models.md",
-    "Building Agents in Python.md",
-    "AI Concepts.md",
+    "AI Security/Defense Strategies/Defense_Strategies.md",
+    "AI Security/Index AI Security Knowledge Base.md",
+    "AI Security/Communities",
+    "AI Security/Communities/AI_Security_Communities.md",
+    "AI Security/Case Studies",
     "AI Learnings/00_Index.md",
-    "AI Learnings.md",
-    "00_Index.md.md",
-    "AI Learnings",
-    "Welcome.md"
+    "AI Learnings/LoRA.md",
+    "AI Security/Defense Strategies/AI_Firewalls.md",
+    "AI Security/Defense Strategies",
+    "AI Security/Autonomous Agents",
+    "AI Security/MCP/Model_Context_Protocol_Vulnerabilities.md",
+    "AI Security/MCP",
+    "AI Security/Prompt Injection/Prompt_Exfiltration_Techniques.md",
+    "AI Security/Prompt Injection/Prompt_Injection_Overview.md",
+    "AI Security/Prompt Injection",
+    "AI Security/AI Hacking",
+    "AI Security/Case Studies/LangChain_Vulnerabilities.md",
+    "AI Security/Case Studies/DeepQuery_Case.md",
+    "AI Security/Case Studies/Amazon_Q_Agent_Hack.md",
+    "AI Security/Case Studies/ChatGPT_Case_Study.md",
+    "AI Security/Autonomous Agents/Floki.md",
+    "AI Security/Autonomous Agents/TARS.md",
+    "AI Security/Autonomous Agents/Reaper.md",
+    "AI Security/Autonomous Agents/PentAGI.md",
+    "AI Security/Autonomous Agents/Autonomous_AI_Agents.md",
+    "AI Security/Prompt Injection/Indirect_Prompt_Injection.md",
+    "AI Security/Prompt Injection/Direct_Prompt_Injection.md",
+    "AI Security/AI Hacking/AI_Jailbreaks_Exploits.md",
+    "AI Security/AI Hacking/AI_Hacking_Vulnerabilities.md",
+    "AI Security/AI Hacking/AI_Penetration_Testing.md",
+    "AI Learnings/Agents.md",
+    "AI Security",
+    "AI Learnings/Agent.md",
+    "Untitled.canvas",
+    "AI Learnings"
   ]
 }

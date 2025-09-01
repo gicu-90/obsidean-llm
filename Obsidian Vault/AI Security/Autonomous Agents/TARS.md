@@ -1,0 +1,11 @@
+- **Overview:** TARS (Threat Assessment & Response System) is an open-source AI-powered pentest orchestrator (GitHub: TARS project)[becomingahacker.org](https://becomingahacker.org/agentic-cybersecurity-tools-122374ce942b?gi=c29efbe6f01d#:~:text=%2A%20Multi,tester%20might%20manually%20investigate%20a). It automates many steps of a red-team assessment by chaining traditional security tools under AI control.
+    
+- **Capabilities:**
+    
+    - _Multi-Tool Orchestration:_ TARS can launch various scanners (e.g. OWASP Nettacker, RustScan, ZAP, Nmap) and feed results from one tool into another based on AI judgment[becomingahacker.org](https://becomingahacker.org/agentic-cybersecurity-tools-122374ce942b?gi=c29efbe6f01d#:~:text=%2A%20Multi,tester%20might%20manually%20investigate%20a). For instance, it may use Nmap for port scanning, then automatically feed open ports to a web scanner.
+        
+    - _Autonomous Reconnaissance:_ Using a web-browsing LLM (via Brave Search API), TARS can gather target information (company data, forums, codebases) to inform testing.
+        
+    - _Intelligent Reporting:_ After running scans, the AI agent parses the outputs to distinguish real issues from noise. It plans to summarize severity and even propose fixes or patches in future versions[becomingahacker.org](https://becomingahacker.org/agentic-cybersecurity-tools-122374ce942b?gi=c29efbe6f01d#:~:text=%2A%20Multi,tester%20might%20manually%20investigate%20a)[becomingahacker.org](https://becomingahacker.org/agentic-cybersecurity-tools-122374ce942b?gi=c29efbe6f01d#:~:text=finding%29.%20,can%20aggregate%20findings%20from%20multiple). Currently, it aggregates findings across tools and uses the LLM to prioritize them.
+        
+- **Citation:** Omar Santos describes TARS’s ability to control multiple scanners and have an LLM make decisions on which tools to run and how to interpret results[becomingahacker.org](https://becomingahacker.org/agentic-cybersecurity-tools-122374ce942b?gi=c29efbe6f01d#:~:text=%2A%20Multi,tester%20might%20manually%20investigate%20a).
